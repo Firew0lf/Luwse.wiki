@@ -9,7 +9,7 @@ addRoute("/error/[%d]+",function(header)
 end)
 ```
 You just have to return the number of the status code ! Here, the function takes the number in the URI as a string, changes it to a number and checks if the number is valid before returning it. If you want to try, type "<hostname>/err/418" in your browser, and watch what it does :) .
-You can also return non-standard status codes, even negatives, but they will be displayed as "Unknown".
+You can also return non-standard status codes, even negatives, but they will be displayed as "Unknown". The message "Example error" can be changed to anything you want.
 
 Now, the files. It's pretty simple too, here is an example for "/static/filename":
 ```
