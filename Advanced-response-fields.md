@@ -1,3 +1,6 @@
+***WARNING: THIS PAGE IS OBSOLETE AND THE CODE DOESN'T WORK ANY MORE***
+
+
 The response fields are very useful if you want to make HTTP-related things, like cookies or auto-refresh.
 To modify them from a route function, you must return a table as second return, containing the fields values.
 
