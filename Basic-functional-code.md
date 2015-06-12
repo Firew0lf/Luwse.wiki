@@ -11,6 +11,6 @@ This will start a server on localhost:8080 with only a / page, which will only d
 
 `local server = server()` will create a server object (useless for now)
 
-`addRoute("/", "some text")` will a a page at / with "some text" as text.
+`addRoute("/", "some text")` will add a page at / with "some text" as text.
 
 `startServer(server)` will start the server `server` and loop on it.
