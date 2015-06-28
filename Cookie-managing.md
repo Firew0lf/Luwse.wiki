@@ -10,7 +10,8 @@ function(header)
   stuff.cookies = {} --we create the cookies table
   stuff.cookies[1] = "username=Toto"
   return "Cookie created !", stuff
-end)```
+end)
+```
 
 Now, you can connect to your server on the page "/setcookie/" and see the cookie in the page's infos.
 
@@ -19,5 +20,6 @@ Actually you can set the cookie, but get it is as simple:
 function(header)
   local cookie = header.cookies[1]
   return cookie
-end)```
+end)
+```
 This will send the content of the cookie to your browser as a page.
