@@ -4,7 +4,8 @@ To create a cookie, you first need to know what is the format of a cookie, it's 
 
 Now, if you want to send to cookie to the client, you just need to add the cookie in the cookies table, like this:
 
-```addRoute("/setcookie/",
+```
+addRoute("/setcookie/",
 function(header)
   local stuff = {} --this table stores parameters for the response header
   stuff.cookies = {} --we create the cookies table
@@ -16,7 +17,8 @@ end)
 Now, you can connect to your server on the page "/setcookie/" and see the cookie in the page's infos.
 
 Actually you can set the cookie, but get it is as simple:
-```addRoute("/getcookie/",
+```
+addRoute("/getcookie/",
 function(header)
   local cookie = header.cookies[1]
   return cookie
